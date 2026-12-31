@@ -1,0 +1,44 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies and build output
+node_modules
+dist
+dist-ssr
+.svelte-kit
+
+# Environment files (keep .env.example if you have one)
+.env
+.env.*
+!.env.example
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swo
+*.swp
+*.swn
+
+# Vim swap / backup files (e.g. MyMusicLibrary.svelte~)
+*.svelte~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misc
+*.tmp
+*.bak
+*.orig
