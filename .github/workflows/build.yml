@@ -31,7 +31,9 @@ jobs:
 
       - name: Compute release tag
         id: tag
-        run: echo "tag=v$(git rev-parse --short HEAD)" >> "$GITHUB_OUTPUT"
+        run: |
+          VERSION=$(node -p "require('./package.json').version")
+          echo "tag=v${VERSION}" >> "$GITHUB_OUTPUT"
 
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v2
