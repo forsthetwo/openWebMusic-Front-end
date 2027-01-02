@@ -29,6 +29,9 @@ jobs:
       - name: Build
         run: npm run build
 
+      - name: Package dist
+        run: zip -r dist.zip dist
+
       - name: Compute release tag
         id: tag
         run: |
@@ -39,5 +42,5 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ steps.tag.outputs.tag }}
-          files: dist/**
+          files: dist.zip
           generate_release_notes: true
